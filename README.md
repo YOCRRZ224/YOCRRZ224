@@ -17,35 +17,6 @@
 
 hey@yocrrz.is-a.dev
 
-#  Tech Stack
-<div align="center">
-
-<!-- Row 1 -->
-<img src="https://img.shields.io/badge/HTML5-FF6C37?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-264DE4?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000" />
-
-<br/>
-
-<!-- Row 2 -->
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=yellow" />
-<img src="https://img.shields.io/badge/Node.js-3C873A?style=for-the-badge&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-
-<br/>
-
-<!-- Row 3 -->
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
-<img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-
-<br/>
-
-<!-- Row 4 -->
-<img src="https://img.shields.io/badge/Nmap-004C97?style=for-the-badge&logo=security&logoColor=white" />
-<img src="https://img.shields.io/badge/Custom_Tools-00ffaa?style=for-the-badge&logo=wrench&logoColor=000" />
-
-</div>
 
 ## Stats
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=YOCRRZ224&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=tokyonight)](https://github-stats-extended.vercel.app/api?username=YOCRRZ224&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=tokyonight)
